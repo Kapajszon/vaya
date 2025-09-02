@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dla Ciebie Zojcia 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <style>
+    body.note-body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      background: linear-gradient(180deg, #ffb6c1, #ff66a3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .note {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 20px 32px;
+      color: white;
+      z-index: 10;
+      text-align: center;
+    }
+
+    .note h1 {
+      font-size: 42px;
+      margin: 0 0 10px;
+    }
+
+    .note p {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .cta-wrap {
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ff4da0, #ff78b3);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(255, 77, 160, 0.35);
+      transition: transform .1s ease, filter .2s ease;
+    }
+
+    .btn:hover { filter: brightness(1.1); transform: translateY(-2px); }
+
+    /* Gwiazdki */
+    .star {
+      position: absolute;
+      background: #fffacd;
+      border-radius: 50%;
+      box-shadow: 0 0 6px #fffacd, 0 0 12px #ffe9a1;
+      opacity: 0.9;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10px); opacity: 0.8; }
+      100% { transform: translateY(110vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body class="note-body">
+  <main class="note">
+    <div class="note-container">
+    <h1>No Cześć 💜</h1>
+    <p>
+      Zojcia,<br>
+      Dziękuję, że jesteś w moim życiu. Twoja obecność sprawia, że każdy dzień nabiera wyjątkowych barw i staje się jaśniejszy, nawet wtedy, gdy wokół panuje szarośc. Jestes dla mnie kimś niezwykle ważnym - kimś bez kogo trudno mi wyobrazić sobie codzienność. Chciałbym, abyś wiedziała, że zależy mi na Tobie bardziej niż na kimkolwiek innym i że moje myśli bardzo często krążą właśnie wokół Ciebie. Twoja radość, uśmiech i ciepło mają w sobie coś magicznego - potrafią rozproszyć każdy smutek i dodać mi sił, gdy ich brakuje. Dlatego chciałbym, żebyś wiedziała, że moją największą intencją jest dawać Ci szczęście i sprawiać, byś każdego dnia czuła się wyjątkowa. Mam nadzieję, że moja obecność będzie nie tylko chwilową iskierką, ale trwałym źródłem uśiechu i wsparcia, ka które zawsze możesz liczyć. Jesteś dla mnie kimś absolutnie niezastąpionym i mam ogromną nadzieję, że nasza więź będzie trwać jak najdłużekj, rozwijając się i przynosząc nam obojgu jeszcze więcej pięknych chwil.
+    </p>
+    <p>Kapucynek 💜</p>
+
+    <div class="cta-wrap">
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Generowanie spadających gwiazdek
+    const numStars = 50;
+    for (let i = 0; i < numStars; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.left = Math.random() * window.innerWidth + 'px';
+      star.style.top = Math.random() * window.innerHeight + 'px';
+      const size = Math.random() * 3 + 2; // 2-5px
+      star.style.width = star.style.height = size + 'px';
+      star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(star);
+    }
+  </script>
+</body>
+</html>
